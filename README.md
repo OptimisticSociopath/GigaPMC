@@ -1,9 +1,9 @@
-# GigaPMC – For Tarkov Enjoyers 2.0.1
+# GigaPMC – For Tarkov Enjoyers 2.0.2
 
 **Author:** Vargor / OptimisticSociopath  
 **Game:** SPT 4.1.6  
 **Optional co-op:** Fika 2.4.6 (shared SPT server)  
-**Version:** 2.0.1
+**Version:** 2.0.2
 
 GigaPMC provides level-, milestone- and Prestige-based PMC health and attribute bonuses.
 
@@ -30,11 +30,11 @@ The default is **Enabled** on the local server installation. The mod checks for 
 
 `99 GigaPMC Developer > 01 DEV VISION - Enable` defaults to **Disabled**.
 
-**Upgrading from a previous 2.0.1 candidate:** BepInEx preserves explicitly saved F12 values. If an earlier build saved the host HP editor as Disabled, press **Reset** on that setting to adopt the new Enabled default. Likewise press Reset for DEV VISION if your old local configuration still has it Enabled. These resets do not reset the seven HP sliders or the other bonus settings.
+**Upgrading from a previous 2.0.2 candidate:** BepInEx preserves explicitly saved F12 values. If an earlier build saved the host HP editor as Disabled, press **Reset** on that setting to adopt the new Enabled default. Likewise press Reset for DEV VISION if your old local configuration still has it Enabled. These resets do not reset the seven HP sliders or the other bonus settings.
 
 ## Installation
 
-Close the game and SPT server. Extract `GigaPMC-v2.0.1-FULL-READY.zip` into the SPT root, keeping the archive's `BepInEx/` and `SPT_Runtime/` folder structure. Replace the previous GigaPMC client and server DLLs after backing them up. The ZIP includes only `fika-server-settings.example.json`; it does **not** replace an existing server `fika-server-settings.json`.
+Close the game and SPT server. Extract `GigaPMC-v2.0.2-FULL-READY.zip` into the SPT root, keeping the archive's `BepInEx/` and `SPT_Runtime/` folder structure. Replace the previous GigaPMC client and server DLLs after backing them up. The ZIP includes only `fika-server-settings.example.json`; it does **not** replace an existing server `fika-server-settings.json`.
 
 - Client: `BepInEx/plugins/GigaPMC.Client.dll`
 - Server: `SPT_Runtime/user/mods/GigaPMC/GigaPMC.Server.dll`
