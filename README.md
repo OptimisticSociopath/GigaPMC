@@ -1,9 +1,9 @@
-# GigaPMC – For Tarkov Enjoyers 2.0.1
+# GigaPMC – For Tarkov Enjoyers 2.0.2
 
 **Author:** Vargor / OptimisticSociopath  
 **Game:** SPT 4.1.6  
 **Optional co-op:** Fika 2.4.6 (shared SPT server)  
-**Version:** 2.0.1
+**Version:** 2.0.2
 
 GigaPMC provides level-, milestone- and Prestige-based PMC health and attribute bonuses.
 
